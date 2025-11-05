@@ -1,0 +1,14 @@
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\bin\Debug\net9.0\StudentGrades.exe
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\bin\Debug\net9.0\StudentGrades.deps.json
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\bin\Debug\net9.0\StudentGrades.runtimeconfig.json
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\bin\Debug\net9.0\StudentGrades.dll
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\bin\Debug\net9.0\StudentGrades.pdb
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.AssemblyInfoInputs.cache
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.AssemblyInfo.cs
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.csproj.CoreCompileInputs.cache
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.dll
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\refint\StudentGrades.dll
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.pdb
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\StudentGrades.genruntimeconfig.cache
+C:\Users\aligo\Projects\CSharpProjects\StudentGrades\StudentGrades\obj\Debug\net9.0\ref\StudentGrades.dll
