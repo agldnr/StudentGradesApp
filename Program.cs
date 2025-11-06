@@ -1,5 +1,4 @@
 ﻿int currentAssignments = 5;
-
 int sophia1 = 93;
 int sophia2 = 87;
 int sophia3 = 98;
